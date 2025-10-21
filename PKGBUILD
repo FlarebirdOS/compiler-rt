@@ -1,6 +1,6 @@
 pkgname=compiler-rt
-pkgver=21.1.0
-pkgrel=1
+pkgver=21.1.3
+pkgrel=2
 pkgdesc="Compiler runtime libraries for clang"
 arch=('x86_64')
 url="https://compiler-rt.llvm.org/"
@@ -16,8 +16,8 @@ makedepends_x86_64=('gcc-libs-32bit')
 options=('!staticlibs')
 source=(https://github.com/llvm/llvm-project/releases/download/llvmorg-${pkgver}/${pkgname}-${pkgver}.src.tar.xz
     https://github.com/llvm/llvm-project/releases/download/llvmorg-${pkgver}/cmake-${pkgver}.src.tar.xz)
-sha256sums=(b065a2686674d931f2696517965260b1c92ffd18a492efb847fafb54457d690f
-    528347c84c3571d9d387b825ef8b07c7ad93e9437243c32173838439c3b6028f)
+sha256sums=(143b6ac5278788a9010f2464e77627945c1633706bb571b664e14a5350670d93
+    4db6f028b6fe360f0aeae6e921b2bd2613400364985450a6d3e6749b74bf733a)
 
 prepare() {
 
